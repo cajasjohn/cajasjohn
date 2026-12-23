@@ -2,8 +2,8 @@
 
 # John Cajas Guijarro
 
-### Economista | Economía del Desarrollo | Economía Política | Econometría | Macroeconomía Computacional
-### Economist | Development Economics | Political Economy | Econometrics | Computational Macroeconomics
+### Economista | Economía del Desarrollo | Economía Política | Econometría | Economía Computacional
+### Economist | Development Economics | Political Economy | Econometrics | Computational Economics
 
 Uso GitHub para organizar y compartir código, notebooks, materiales docentes y recursos reproducibles para economía, econometría e investigación económica.
 
